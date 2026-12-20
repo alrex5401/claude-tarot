@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- favicon（金月亮、深色組標準、見 000_Agent/brand/深色設計標準.md） -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+
+  <title>塔羅密語 iPhone App — 給朋友的介紹</title>
+  <meta name="description" content="塔羅密語 iPhone App：每天抽一張牌、本機 AI 解讀、紀錄與心情回顧。目前只分享給朋友，這頁說明它能做什麼、怎麼拿到。">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- 版面沿用 support.html（同一組顏色、導覽列、頁尾）；新加的只有 .lead／.features／.shots／.steps 四組 -->
+  <style>
+    :root {
+      --color-primary: #9B7EBD;
+      --color-cta: #E8C547;
+      --color-text: #F5F0FA;
+      --color-muted: #9F8AB8;
+      --color-border: rgba(255, 255, 255, 0.12);
+      --glass-bg: rgba(255, 255, 255, 0.06);
+      --font: 'Noto Serif TC', serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      font-weight: 400;
+      color: var(--color-text);
+      background: linear-gradient(135deg, #1A0B2E 0%, #3D1F5F 50%, #1A0B2E 100%);
+      background-attachment: fixed;
+      line-height: 1.85;
+      letter-spacing: 0.015em;
+      min-height: 100vh;
+    }
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(26, 11, 46, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--color-border);
+      padding-top: env(safe-area-inset-top);
+    }
+    .nav-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-cta);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+    }
+    .nav-logo { width: 26px; height: 26px; }
+    .nav-back {
+      margin-left: auto;
+      color: var(--color-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+    .nav-back:hover { color: var(--color-cta); }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin: 0 0 0.5rem;
+    }
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--color-cta);
+      margin: 2.5rem 0 0.85rem;
+      letter-spacing: 0.03em;
+      border-bottom: 1px solid var(--color-border);
+      padding-bottom: 0.4rem;
+    }
+    h3 {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin: 1.5rem 0 0.6rem;
+    }
+    p { margin: 0.6rem 0 1rem; }
+    ul, ol {
+      padding-left: 1.4rem;
+      margin: 0.6rem 0 1rem;
+    }
+    li { margin-bottom: 0.4rem; }
+    a { color: var(--color-cta); }
+    a:hover { color: #fff; }
+    .callout {
+      background: var(--glass-bg);
+      border-left: 3px solid var(--color-cta);
+      padding: 1rem 1.2rem;
+      margin: 1.25rem 0;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .lead {
+      font-size: 1.08rem;
+      color: var(--color-text);
+      margin-bottom: 1.5rem;
+    }
+    .tagline {
+      color: var(--color-muted);
+      font-size: 1rem;
+      margin: 0 0 1.5rem;
+    }
+    .features {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .features li {
+      background: var(--glass-bg);
+      border: 1px solid var(--color-border);
+      border-radius: 10px;
+      padding: 0.9rem 1.1rem;
+      margin: 0;
+    }
+    .features b { color: var(--color-cta); display: block; margin-bottom: 0.2rem; }
+    .shots {
+      display: flex;
+      gap: 1rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 0.75rem;
+      margin: 1rem 0;
+    }
+    .shots figure {
+      flex: 0 0 min(70%, 230px);
+      margin: 0;
+      scroll-snap-align: start;
+    }
+    .shots img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 18px;
+      border: 1px solid var(--color-border);
+    }
+    .shots figcaption {
+      color: var(--color-muted);
+      font-size: 0.88rem;
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+    .steps {
+      list-style: none;
+      padding: 0;
+      counter-reset: step;
+    }
+    .steps li {
+      position: relative;
+      padding: 0.2rem 0 0.9rem 2.6rem;
+      margin: 0;
+    }
+    .steps li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0.15rem;
+      width: 1.8rem;
+      height: 1.8rem;
+      border-radius: 50%;
+      background: var(--color-cta);
+      color: #1A0B2E;
+      font-weight: 700;
+      text-align: center;
+      line-height: 1.8rem;
+      font-size: 0.95rem;
+    }
+    .steps b { color: var(--color-text); }
+    .note { color: var(--color-muted); font-size: 0.9rem; }
+    footer {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      border-top: 1px solid var(--color-border);
+      color: var(--color-muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+    /* 頁尾 LOGO：原圖是深藍墨色、透明底，深紫底上看不見 ⇒ 墊塔羅牌套框同一個米色紙底（與 App 同一份寫法） */
+    .footer-mark { display: inline-block; background: #F3ECDF; border-radius: 10px; padding: 4px 10px; margin-bottom: 8px; }
+    .footer-mark img { display: block; height: 30px; width: auto; }
+  </style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <svg class="nav-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><mask id="nav-moon-app"><rect width="32" height="32" fill="white"/><circle cx="19.5" cy="13" r="8" fill="black"/></mask></defs>
+          <circle cx="16" cy="16" r="10" fill="currentColor" mask="url(#nav-moon-app)"/>
+          <path d="M7 5 L8.2 7.8 L11 9 L8.2 10.2 L7 13 L5.8 10.2 L3 9 L5.8 7.8 Z" fill="currentColor"/>
+          <circle cx="25" cy="24" r="1.1" fill="currentColor"/>
+        </svg>
+        <span>TAROT</span>
+      </a>
+      <a class="nav-back" href="index.html">← 回首頁</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <h1>塔羅密語 iPhone App</h1>
+    <p class="tagline">每天抽一張牌，跟自己聊聊。</p>
+
+    <p class="lead">這是一個 iPhone 上的塔羅 App：抽牌、看牌義、讓 AI 幫你把牌讀成一段話，再把每次的心情留下來。它目前只分享給朋友，不在 App Store 上；看完有興趣，跟介紹你來看這頁的人說一聲就好。</p>
+
+    <h2>它能做什麼</h2>
+    <ul class="features">
+      <li><b>每天一張，或用牌陣問得更深</b>單張抽牌之外，還有「意識與潛意識」「時間之流」「多擇一」三種牌陣。可以讓 App 隨機抽，也可以自己抽。</li>
+      <li><b>AI 幫你解讀</b>預設用 iPhone 本機的 AI：不用申請金鑰、不用付費、沒網路也能用，你的問題和牌不會離開手機。想要更細的解讀，可以改用自己的 OpenAI 金鑰，或抽完一鍵帶去 ChatGPT 問。</li>
+      <li><b>紀錄與心情回顧</b>每次抽牌都會留下紀錄，可以看最近 7、14、30 天的心情起伏，和抽到哪些牌。紀錄會自動備份到你自己的 iCloud，換手機也救得回來。</li>
+      <li><b>小地方的貼心</b>每日提醒、桌面小工具、對 Siri 說「用塔羅密語抽一張牌」、把紀錄送進 iPhone 的「日誌」App。</li>
+      <li><b>78 張經典牌</b>牌面是 1909 年 Waite 塔羅的公共領域版本，牌義用現代的繁體中文重新寫過。</li>
+    </ul>
+
+    <h2>看起來長這樣</h2>
+    <div class="shots" aria-label="App 畫面，可以左右滑動">
+      <figure>
+        <img src="images/app/ai-reading.jpg" alt="抽到戰車正位，下方是 AI 寫的解讀" width="552" height="1200" loading="lazy">
+        <figcaption>抽完牌，AI 把它讀成一段話</figcaption>
+      </figure>
+      <figure>
+        <img src="images/app/spreads.jpg" alt="進階牌陣頁：意識與潛意識、時間之流、多擇一" width="552" height="1200" loading="lazy">
+        <figcaption>三種進階牌陣</figcaption>
+      </figure>
+      <figure>
+        <img src="images/app/review.jpg" alt="回顧頁：最近 14 天的心情趨勢與牌類型分布" width="552" height="1200" loading="lazy">
+        <figcaption>回顧最近的心情起伏</figcaption>
+      </figure>
+    </div>
+    <p class="note">畫面可以左右滑動。</p>
+
+    <h2>你的資料在哪裡</h2>
+    <p>這個 App 沒有自己的伺服器，不收集你的個人資料。抽牌紀錄存在你的 iPhone 和你自己的 iCloud 裡；要送到 OpenAI 或 ChatGPT 之前，App 會先說明會送出什麼、問你同不同意。完整說明在<a href="privacy.html">隱私政策</a>。</p>
+
+    <h2>需要什麼</h2>
+    <ul>
+      <li>一支 iPhone，系統要是 iOS 27 以上（目前只有 iPhone 版）。</li>
+      <li>本機 AI 解讀需要支援 Apple 智慧的 iPhone（iPhone 15 Pro 以上），並在設定裡開啟 Apple 智慧；沒有也沒關係，可以改用 OpenAI 金鑰或一鍵問 ChatGPT。</li>
+      <li>因為不是從 App Store 裝的，安裝後要打開 iPhone 的「開發者模式」才能使用（下面會說明）。</li>
+    </ul>
+
+    <h2>怎麼拿到</h2>
+    <ol class="steps">
+      <li><b>跟介紹你來的人說想試試。</b>他會傳給你一個專屬網址，7 天內有效。</li>
+      <li><b>打開網址、填一點資料。</b>姓名或暱稱、一種聯絡方式、一句留言，讓他知道是你。</li>
+      <li><b>用 Safari 下載並安裝「描述檔」。</b>它只做一件事：讓 iPhone 回傳這支手機的識別碼和型號，這樣才能把你的手機加進可以安裝的名單。</li>
+      <li><b>等候登錄。</b>登錄好會有人通知你。</li>
+      <li><b>回到同一個網址，按「安裝」。</b></li>
+      <li><b>打開開發者模式。</b>「設定」→「隱私權與安全性」→「開發者模式」→ 打開 → 重新開機；開機後按「開啟」、輸入解鎖密碼，就可以開始抽牌了。</li>
+    </ol>
+
+    <div class="callout">
+      <p><b>先知道這兩件事：</b></p>
+      <ul>
+        <li>如果你的 iPhone 開了「失竊裝置保護」，而你人不在家或公司這類常去的地方，安裝描述檔可能要先等一小時的「安全性延遲」。等時間到再回來裝就好，不是壞掉。</li>
+        <li>開發者模式會降低手機的安全性，不用的時候可以關掉（關了塔羅密語就打不開，要用時再打開）。</li>
+      </ul>
+    </div>
+
+    <h2>常見問題</h2>
+    <h3>可以直接傳給別人裝嗎？</h3>
+    <p>不行，每一支手機都要各自加進名單。身邊有人想試，請他也來問介紹你的人。</p>
+    <h3>裝了之後會一直能用嗎？</h3>
+    <p>這種安裝方式有使用期限，到期前會再提供新版，照網頁重新安裝就好；新版會直接蓋過舊版，紀錄也有自動備份在你的 iCloud。</p>
+    <h3>有 Android 版嗎？</h3>
+    <p>目前只有 iPhone。沒有 iPhone 的話，可以先用<a href="index.html">網站上的抽牌工具</a>，在瀏覽器裡抽牌。</p>
+    <h3>用起來有問題怎麼辦？</h3>
+    <p>先看<a href="support.html">支援與常見問題</a>，裡面有 AI 解讀、iCloud 還原、Siri 這些的說明。</p>
+
+    <p class="note">塔羅密語只供娛樂與自我覺察，不構成醫療、心理、法律或財務建議。</p>
+
+  </main>
+
+  <footer>
+    <span class="footer-mark"><img src="brand/tarot-mark.png" alt="仆洛宅"></span><br>
+    © 2026 Alex Yeh　・　<a href="index.html">首頁 / Home</a>　・　<a href="support.html">支援 / Support</a>　・　<a href="privacy.html">隱私政策 / Privacy</a>
+  </footer>
+
+</body>
+</html>
