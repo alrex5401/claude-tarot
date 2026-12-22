@@ -656,9 +656,10 @@
               <button type="button" id="copy-btn" class="cta-primary">複製 Prompt</button>
               <button type="button" id="ask-gpt-btn" class="cta-primary">詢問 ChatGPT →</button>
               <button type="button" id="ask-claude-btn" class="cta-primary">詢問 Claude →</button>
+              <button type="button" id="ask-gemini-btn" class="cta-primary">詢問 Gemini →</button>
               <span id="copy-status" class="copy-status" aria-live="polite"></span>
             </div>
-            <p class="hint">按「詢問 ChatGPT」或「詢問 Claude」自動開新分頁帶 prompt 過去、或複製貼到 Gemini。</p>
+            <p class="hint">按「詢問 ChatGPT」或「詢問 Claude」會開新分頁，prompt 自動帶過去。<br>按「詢問 Gemini」會先幫你複製 prompt 再開 Gemini，到那邊貼上、送出就好。</p>
           </div>
         </div>
 
@@ -680,6 +681,7 @@
   <script src="js/cards.js"></script>
   <!-- 翻牌儀式（正本在 Tarot/ritual/ritual.js、用 sync.py 複製過來，不要直接改這份） -->
   <script src="js/ritual.js"></script>
+  <script src="js/ask-gemini.js"></script>
 
   <script>
     // Nav scroll shadow
@@ -1061,6 +1063,21 @@
         window.open(url, '_blank', 'noopener,noreferrer');
       }
       if (askClaudeBtn) askClaudeBtn.addEventListener('click', handleAskClaude);
+
+      // ===== 詢問 Gemini 按鈕（網址帶不了 prompt：先複製再開新 tab，見 js/ask-gemini.js）=====
+      const askGeminiBtn = $('#ask-gemini-btn');
+      function handleAskGemini() {
+        const text = promptPreview.textContent || '';
+        if (!text) return;
+        if (!window.TarotAskGemini || !window.TarotAskGemini.open(text)) {
+          handleCopy();   // 複製失敗就不開 Gemini，改走「複製 Prompt」那條（含手動複製退路）
+          return;
+        }
+        clearTimeout(copyResetTimer);   // 這句留著不淡出：從 Gemini 切回來還看得到
+        copyStatus.textContent = '✓ 已複製，到 Gemini 貼上送出';
+        copyStatus.classList.add('show');
+      }
+      if (askGeminiBtn) askGeminiBtn.addEventListener('click', handleAskGemini);
 
       // ===== 抽牌按鈕 =====
       // 翻牌儀式：只管畫面，交回同一份陣列（內容不變）；取消回 null；模組出錯就退回直接出結果
