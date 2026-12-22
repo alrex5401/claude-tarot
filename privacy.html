@@ -185,7 +185,7 @@
   <main>
 
     <h1>隱私政策</h1>
-    <p class="updated">最後更新：2026 年 11 月 8 日　・　生效日：2026 年 11 月 8 日</p>
+    <p class="updated">最後更新：2026 年 12 月 22 日　・　生效日：2026 年 12 月 22 日</p>
 
     <div class="callout">
       <strong>一句話總結：</strong>我們不收集你的個人資料。塔羅密語的 iPhone App 沒有伺服器，抽牌紀錄和心得存在你的 iPhone，並自動備份到你自己的 iCloud；只有在你按下按鈕、而且同意之後，內容才會送到 OpenAI 或 ChatGPT。網站不存任何紀錄。連接器（Tarot Whisper）的工具只要求抽牌需要的參數，不要求也不保存你的問題；透過 ChatGPT 呼叫時，OpenAI 會另外附帶大概位置等資料（詳見第 12 節）。
@@ -285,10 +285,10 @@
     </ul>
 
     <h3>12-2 用途</h3>
-    <p>只用來抽牌、回傳牌義，以及限制短時間內的呼叫次數、防止濫用：ChatGPT 附帶的匿名使用者 ID 只拿來計算每分鐘的呼叫次數；Cloudflare 的防火牆會依連線的 IP 位址計算短時間內的請求次數；其他 ChatGPT 附帶的資料我們不使用。</p>
+    <p>只用來抽牌、回傳牌義，以及限制短時間內的呼叫次數、防止濫用：ChatGPT 附帶的匿名使用者 ID 只拿來計算每分鐘的呼叫次數；Cloudflare 的防火牆會依連線的 IP 位址計算短時間內的請求次數，也用來判斷請求是不是來自 Claude 或 ChatGPT 的伺服器，不是的話就擋下；其他 ChatGPT 附帶的資料我們不使用。</p>
 
     <h3>12-3 保存期限</h3>
-    <p>我們不保存工具參數、你的問題、位置或任何識別碼。連接器出錯時，程式只記一筆「哪個動作、什麼錯誤代碼」，Cloudflare 會加上時間等系統欄位；這筆紀錄不含參數或對話內容，存在 Cloudflare 帳號裡，最多保存 7 天後自動刪除。</p>
+    <p>我們不保存工具參數、你的問題、位置或任何識別碼。連接器出錯時，程式只記一筆「哪個動作、什麼錯誤代碼」，Cloudflare 會加上時間等系統欄位；這筆紀錄不含參數或對話內容，存在 Cloudflare 帳號裡，最多保存 7 天後自動刪除。被防火牆擋下的請求，Cloudflare 會另外留一筆含 IP 位址的防火牆紀錄，依 Cloudflare 的保存期限刪除。</p>
 
     <h3>12-4 誰會經手</h3>
     <ul>
@@ -314,7 +314,7 @@
     <div class="lang-divider">ENGLISH VERSION</div>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: November 8, 2026　・　Effective date: November 8, 2026</p>
+    <p class="updated">Last updated: December 22, 2026　・　Effective date: December 22, 2026</p>
 
     <div class="callout">
       <strong>TL;DR:</strong> We collect <strong>no personal data</strong>. The 塔羅密語 (Tarot Whisper) iPhone app has no server: your draws and notes are stored on your iPhone and backed up automatically to your own iCloud, and content goes to OpenAI or ChatGPT only after you tap a button and agree. The website keeps no records at all. The connector's tools ask only for the parameters a draw needs, and neither ask for nor store your question; when called through ChatGPT, OpenAI also attaches data such as your approximate location (see section 12).
@@ -414,10 +414,10 @@
     </ul>
 
     <h3>12-2 How We Use It</h3>
-    <p>Only to draw cards, return card meanings, and limit how often the connector can be called in a short time to prevent abuse. The anonymous user ID attached by ChatGPT is used only to count calls per minute; Cloudflare's firewall counts requests per IP address over short periods; we do not use the other data ChatGPT attaches.</p>
+    <p>Only to draw cards, return card meanings, and limit how often the connector can be called in a short time to prevent abuse. The anonymous user ID attached by ChatGPT is used only to count calls per minute; Cloudflare's firewall counts requests per IP address over short periods and also uses the IP address to check whether a request comes from Claude's or ChatGPT's servers, blocking it if not; we do not use the other data ChatGPT attaches.</p>
 
     <h3>12-3 Retention</h3>
-    <p>We do not store tool parameters, your question, your location, or any identifier. When the connector hits an error, the program logs only which action failed and the error code, and Cloudflare adds a timestamp and other system fields. This record contains no parameters or conversation content, is kept in our Cloudflare account, and is deleted automatically after at most 7 days.</p>
+    <p>We do not store tool parameters, your question, your location, or any identifier. When the connector hits an error, the program logs only which action failed and the error code, and Cloudflare adds a timestamp and other system fields. This record contains no parameters or conversation content, is kept in our Cloudflare account, and is deleted automatically after at most 7 days. When the firewall blocks a request, Cloudflare keeps a separate firewall record that includes the IP address and deletes it under Cloudflare's own retention period.</p>
 
     <h3>12-4 Who Handles It</h3>
     <ul>
