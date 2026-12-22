@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- favicon（金月亮、深色組標準、見 000_Agent/brand/深色設計標準.md） -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+
+  <title>服務條款 — 塔羅密語（網站、連接器與 iPhone App）</title>
+  <meta name="description" content="塔羅密語（Tarot Whisper）網站、連接器與 iPhone App 的服務條款：免費提供、供自我覺察與娛樂，不構成專業建議。">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --color-primary: #9B7EBD;
+      --color-cta: #E8C547;
+      --color-text: #F5F0FA;
+      --color-muted: #9F8AB8;
+      --color-border: rgba(255, 255, 255, 0.12);
+      --glass-bg: rgba(255, 255, 255, 0.06);
+      --font: 'Noto Serif TC', serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      font-weight: 400;
+      color: var(--color-text);
+      background: linear-gradient(135deg, #1A0B2E 0%, #3D1F5F 50%, #1A0B2E 100%);
+      background-attachment: fixed;
+      line-height: 1.85;
+      letter-spacing: 0.015em;
+      min-height: 100vh;
+    }
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(26, 11, 46, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--color-border);
+      padding-top: env(safe-area-inset-top);
+    }
+    .nav-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-cta);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+    }
+    .nav-logo { width: 26px; height: 26px; }
+    .nav-back {
+      margin-left: auto;
+      color: var(--color-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+    .nav-back:hover { color: var(--color-cta); }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin: 0 0 0.5rem;
+    }
+    .updated {
+      color: var(--color-muted);
+      font-size: 0.92rem;
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--color-cta);
+      margin: 2.5rem 0 0.85rem;
+      letter-spacing: 0.03em;
+      border-bottom: 1px solid var(--color-border);
+      padding-bottom: 0.4rem;
+    }
+    h3 {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin: 1.5rem 0 0.6rem;
+    }
+    p { margin: 0.6rem 0 1rem; }
+    ul, ol {
+      padding-left: 1.4rem;
+      margin: 0.6rem 0 1rem;
+    }
+    li { margin-bottom: 0.4rem; }
+    a { color: var(--color-cta); }
+    a:hover { color: #fff; }
+    code {
+      background: var(--glass-bg);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.92em;
+    }
+    .callout {
+      background: var(--glass-bg);
+      border-left: 3px solid var(--color-cta);
+      padding: 1rem 1.2rem;
+      margin: 1.25rem 0;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .lang-divider {
+      margin: 3.5rem 0 1.5rem;
+      text-align: center;
+      color: var(--color-muted);
+      font-size: 0.88rem;
+      letter-spacing: 0.15em;
+    }
+    .lang-divider::before,
+    .lang-divider::after {
+      content: '';
+      display: inline-block;
+      width: 60px;
+      height: 1px;
+      background: var(--color-border);
+      vertical-align: middle;
+      margin: 0 1rem;
+    }
+    footer {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      border-top: 1px solid var(--color-border);
+      color: var(--color-muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+    /* 頁尾 LOGO：原圖是深藍墨色、透明底，深紫底上看不見 ⇒ 墊塔羅牌套框同一個米色紙底（與 App 同一份寫法） */
+    .footer-mark { display: inline-block; background: #F3ECDF; border-radius: 10px; padding: 4px 10px; margin-bottom: 8px; }
+    .footer-mark img { display: block; height: 30px; width: auto; }
+  </style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <svg class="nav-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><mask id="nav-moon-terms"><rect width="32" height="32" fill="white"/><circle cx="19.5" cy="13" r="8" fill="black"/></mask></defs>
+          <circle cx="16" cy="16" r="10" fill="currentColor" mask="url(#nav-moon-terms)"/>
+          <path d="M7 5 L8.2 7.8 L11 9 L8.2 10.2 L7 13 L5.8 10.2 L3 9 L5.8 7.8 Z" fill="currentColor"/>
+          <circle cx="25" cy="24" r="1.1" fill="currentColor"/>
+        </svg>
+        <span>TAROT</span>
+      </a>
+      <a class="nav-back" href="index.html">← 回首頁</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <h1>服務條款</h1>
+    <p class="updated">最後更新：2026 年 12 月 22 日　・　生效日：2026 年 12 月 22 日</p>
+
+    <div class="callout">
+      <strong>一句話總結：</strong>塔羅密語免費提供，拿來自我覺察和娛樂。請不要濫用；解讀內容由你自己判斷，不能當成專業建議。
+    </div>
+
+    <h2>1. 適用範圍</h2>
+    <p>本條款適用於「塔羅密語」（Tarot Whisper）的三個產品，都由 Alex Yeh（以下稱「我們」）個人製作：</p>
+    <ul>
+      <li><strong>網站</strong>：<a href="https://tarot.angelz13.com/">tarot.angelz13.com</a></li>
+      <li><strong>連接器（Tarot Whisper）</strong>：加到你自己的 Claude 或 ChatGPT 裡使用，見<a href="connector.html">連接器說明頁</a></li>
+      <li><strong>iPhone App</strong></li>
+    </ul>
+    <p>開始使用任何一個，就表示你同意本條款。不同意的話，請不要使用；已經加入的連接器可以隨時移除，App 可以隨時刪除。</p>
+
+    <h2>2. 我們提供什麼</h2>
+    <ul>
+      <li>隨機抽牌，以及 78 張塔羅牌的牌名、關鍵字、象徵說明和牌圖。</li>
+      <li>網站和連接器只提供牌的資料，解讀由你自己選的 AI 完成。App 的解讀由 iPhone 本機 AI 或你自己設定的 OpenAI 產生。</li>
+      <li>三個產品都不收費，也沒有廣告。你使用 Claude、ChatGPT、OpenAI API 或行動網路的費用，由你自己和那些業者結算。</li>
+    </ul>
+
+    <h2>3. 塔羅內容的性質</h2>
+    <p>抽牌結果是隨機的，不能預測未來。塔羅是自我覺察與娛樂的工具，<strong>不構成醫療、心理治療、法律、財務、投資或任何專業建議</strong>。請不要只憑抽牌或 AI 的解讀做重要決定；AI 也可能出錯。</p>
+    <p>如果你正面臨情緒困擾或心理危機，請尋求專業協助（台灣 24 小時生命線：1995；張老師專線：1980；衛福部安心專線：1925）。</p>
+
+    <h2>4. 使用年齡</h2>
+    <p>本服務不是為未滿 13 歲的兒童設計。未成年人請先取得家長或監護人同意。你使用的 AI 服務可能另有年齡規定，請一併遵守。</p>
+
+    <h2>5. 請不要這樣用</h2>
+    <ul>
+      <li>用程式大量呼叫、干擾服務運作，或繞過呼叫次數限制和防火牆。</li>
+      <li>把我們的連接器當成你自己產品的後端。想用牌義資料，可以直接取用公開的<a href="https://github.com/alrex5401/claude-tarot" target="_blank" rel="noopener">原始碼與資料</a>。</li>
+      <li>試圖入侵、植入惡意程式，或用來從事違法行為。</li>
+      <li>冒用「塔羅密語」、「Tarot Whisper」或「仆洛宅」的名義，或讓人誤以為你的產品由我們提供。</li>
+    </ul>
+    <p>發現濫用時，我們可以限制或擋下相關的連線，不一定會事先通知。</p>
+
+    <h2>6. 智慧財產權</h2>
+    <ul>
+      <li>牌義與牌圖取自公共領域的偉特塔羅牌（A. E. Waite、Pamela Colman Smith），來源見 <a href="https://github.com/alrex5401/claude-tarot/blob/main/SOURCES.md" target="_blank" rel="noopener">SOURCES.md</a>。</li>
+      <li>公開在 GitHub 的程式與資料採 <a href="https://github.com/alrex5401/claude-tarot/blob/main/LICENSE" target="_blank" rel="noopener">MIT 授權</a>，依該授權使用，不受第 5 節第 2 項限制。</li>
+      <li>「仆洛宅」的名稱、角色與標誌不在上述授權範圍內，權利由我們保留。</li>
+      <li>你輸入的問題和心得是你的，我們不主張任何權利。</li>
+    </ul>
+
+    <h2>7. 第三方服務</h2>
+    <p>Claude 由 Anthropic 提供，ChatGPT 與 OpenAI API 由 OpenAI 提供，網站與連接器由 Cloudflare 託管。你使用這些服務時，適用它們各自的條款。塔羅密語由我們獨立製作，不是 Anthropic、OpenAI、Apple 或 Cloudflare 的產品，也沒有得到它們背書。</p>
+
+    <h2>8. 隱私</h2>
+    <p>我們怎麼處理資料，寫在<a href="privacy.html">隱私政策</a>。</p>
+
+    <h2>9. 服務變更與中止</h2>
+    <p>這是個人維護的免費服務，我們可能調整功能、暫停或停止提供，也不保證隨時可用或完全沒有錯誤。</p>
+
+    <h2>10. 責任限制</h2>
+    <p>本服務依現狀免費提供。在法律允許的範圍內，因使用或無法使用本服務、依賴抽牌或 AI 解讀所造成的損失，我們不負賠償責任。法律規定不能排除或限制的責任，以及你依消費者保護法令享有的權利，不受本條款影響。</p>
+
+    <h2>11. 準據法</h2>
+    <p>本條款以中華民國（台灣）法律為準據法。你居住地的法律如果有強制保護消費者的規定，仍然適用。</p>
+
+    <h2>12. 條款變更</h2>
+    <p>條款有變更時，會更新本頁的「最後更新」日期，從更新日起生效。更新後繼續使用，就表示你同意新的條款。中文版與英文版有出入時，以中文版為準。</p>
+
+    <h2>13. 聯絡方式</h2>
+    <p>對本條款有任何疑問，請來信：<a href="mailto:alex.yeh@angelz13.com">alex.yeh@angelz13.com</a></p>
+
+    <div class="lang-divider">ENGLISH VERSION</div>
+
+    <h1>Terms of Service</h1>
+    <p class="updated">Last updated: December 22, 2026　・　Effective date: December 22, 2026</p>
+
+    <div class="callout">
+      <strong>In short:</strong> Tarot Whisper (塔羅密語) is free and meant for self-reflection and entertainment. Please don't abuse it. Use your own judgment about any reading; it is not professional advice.
+    </div>
+
+    <h2>1. What These Terms Cover</h2>
+    <p>These terms cover the three Tarot Whisper (塔羅密語) products, all made by Alex Yeh as an individual ("we"):</p>
+    <ul>
+      <li><strong>Website</strong>: <a href="https://tarot.angelz13.com/">tarot.angelz13.com</a></li>
+      <li><strong>Connector (Tarot Whisper)</strong>: used inside your own Claude or ChatGPT; see the <a href="connector.html">connector page</a></li>
+      <li><strong>iPhone app</strong></li>
+    </ul>
+    <p>By using any of them, you agree to these terms. If you do not agree, please do not use them. You can remove the connector or delete the app at any time.</p>
+
+    <h2>2. What We Provide</h2>
+    <ul>
+      <li>Random card draws, plus names, keywords, symbolism notes and images for the 78 tarot cards.</li>
+      <li>The website and connector provide card data only; the AI you choose does the reading. In the app, readings come from on-device AI on your iPhone or from OpenAI if you set it up.</li>
+      <li>All three are free and carry no ads. Any cost of using Claude, ChatGPT, the OpenAI API or mobile data is between you and those providers.</li>
+    </ul>
+
+    <h2>3. The Nature of Tarot Content</h2>
+    <p>Draws are random and cannot predict the future. Tarot is a tool for self-reflection and entertainment and <strong>does not constitute medical, psychological, legal, financial, investment, or any other professional advice</strong>. Do not make important decisions based only on a draw or an AI reading; AI can be wrong.</p>
+    <p>If you are experiencing emotional distress or a mental health crisis, please seek professional support.</p>
+
+    <h2>4. Age</h2>
+    <p>The service is not designed for children under 13. If you are a minor, get permission from a parent or guardian first. The AI service you use may have its own age rules, which also apply.</p>
+
+    <h2>5. Please Do Not</h2>
+    <ul>
+      <li>Send automated bulk requests, disrupt the service, or bypass rate limits or the firewall.</li>
+      <li>Use our connector as the backend of your own product. If you want the card data, take it directly from the public <a href="https://github.com/alrex5401/claude-tarot" target="_blank" rel="noopener">source code and data</a>.</li>
+      <li>Attempt to break in, introduce malware, or use the service for anything illegal.</li>
+      <li>Pass yourself off as 塔羅密語, Tarot Whisper or 仆洛宅 (Puluozhai), or suggest that we provide your product.</li>
+    </ul>
+    <p>If we find abuse, we may limit or block the connections involved, possibly without notice.</p>
+
+    <h2>6. Intellectual Property</h2>
+    <ul>
+      <li>Card meanings and images come from the public-domain Rider–Waite–Smith deck (A. E. Waite, Pamela Colman Smith); see <a href="https://github.com/alrex5401/claude-tarot/blob/main/SOURCES.md" target="_blank" rel="noopener">SOURCES.md</a>.</li>
+      <li>The code and data published on GitHub are under the <a href="https://github.com/alrex5401/claude-tarot/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>. Use under that license is not limited by the second item in section 5.</li>
+      <li>The 仆洛宅 (Puluozhai) name, character and logo are not covered by that license, and we reserve those rights.</li>
+      <li>Your questions and notes are yours. We claim no rights to them.</li>
+    </ul>
+
+    <h2>7. Third-Party Services</h2>
+    <p>Claude is provided by Anthropic, ChatGPT and the OpenAI API by OpenAI, and the website and connector are hosted by Cloudflare. Their own terms apply when you use them. Tarot Whisper is made independently; it is not a product of, or endorsed by, Anthropic, OpenAI, Apple or Cloudflare.</p>
+
+    <h2>8. Privacy</h2>
+    <p>Our <a href="privacy.html">Privacy Policy</a> explains how we handle data.</p>
+
+    <h2>9. Changes to the Service</h2>
+    <p>This is a free service maintained by one person. We may change, pause or stop it, and we do not promise that it will always be available or free of errors.</p>
+
+    <h2>10. Limitation of Liability</h2>
+    <p>The service is provided free of charge and as is. To the extent the law allows, we are not liable for losses arising from using or being unable to use the service, or from relying on a draw or an AI reading. Nothing in these terms affects liability that cannot be excluded or limited by law, or your rights under consumer protection law.</p>
+
+    <h2>11. Governing Law</h2>
+    <p>These terms are governed by the laws of Taiwan (Republic of China). Mandatory consumer protection rules where you live still apply.</p>
+
+    <h2>12. Changes to These Terms</h2>
+    <p>When these terms change, we will update the "Last updated" date above, and the changes take effect from that date. Continuing to use the service means you accept the new terms. If the Chinese and English versions differ, the Chinese version prevails.</p>
+
+    <h2>13. Contact</h2>
+    <p>Questions about these terms: <a href="mailto:alex.yeh@angelz13.com">alex.yeh@angelz13.com</a></p>
+
+  </main>
+
+  <footer>
+    <span class="footer-mark"><img src="brand/tarot-mark.png" alt="仆洛宅"></span><br>
+    © 2026 Alex Yeh　・　<a href="index.html">首頁 / Home</a>　・　<a href="privacy.html">隱私政策 / Privacy</a>　・　<a href="support.html">支援 / Support</a>
+  </footer>
+
+</body>
+</html>
