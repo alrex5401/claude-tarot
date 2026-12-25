@@ -9,7 +9,7 @@
   <link rel="apple-touch-icon" href="images/favicon-180.png">
 
   <title>隱私政策 — 塔羅密語（iPhone App、網站與連接器）</title>
-  <meta name="description" content="塔羅密語（Tarot Whisper）iPhone App、網站與連接器的隱私政策：App 沒有伺服器、紀錄存在你的 iPhone 和你自己的 iCloud，送到 OpenAI／ChatGPT 前會先問你；網站不存任何紀錄；連接器不要求也不保存你的問題。">
+  <meta name="description" content="塔羅密語（Tarot Whisper）iPhone App、網站與連接器的隱私政策：App 不收集個人資料、只會連線查有沒有新版，紀錄存在你的 iPhone 和你自己的 iCloud，送到 OpenAI／ChatGPT／Gemini 前會先問你；網站不存任何紀錄；連接器不要求也不保存你的問題。">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -185,28 +185,29 @@
   <main>
 
     <h1>隱私政策</h1>
-    <p class="updated">最後更新：2026 年 12 月 22 日　・　生效日：2026 年 12 月 22 日</p>
+    <p class="updated">最後更新：2026 年 12 月 25 日　・　生效日：2026 年 12 月 25 日</p>
 
     <div class="callout">
-      <strong>一句話總結：</strong>我們不收集你的個人資料。塔羅密語的 iPhone App 沒有伺服器，抽牌紀錄和心得存在你的 iPhone，並自動備份到你自己的 iCloud；只有在你按下按鈕、而且同意之後，內容才會送到 OpenAI 或 ChatGPT。網站不存任何紀錄。連接器（Tarot Whisper）的工具只要求抽牌需要的參數，不要求也不保存你的問題；透過 ChatGPT 呼叫時，OpenAI 會另外附帶大概位置等資料（詳見第 12 節）。
+      <strong>一句話總結：</strong>我們不收集你的個人資料。塔羅密語的 iPhone App 不會把你的問題、抽牌與解讀傳到我們的網站，打開時只會查有沒有新版（見第 2 節）；抽牌紀錄和心得存在你的 iPhone，並自動備份到你自己的 iCloud；只有在你按下按鈕、而且同意之後，內容才會送到 OpenAI、ChatGPT 或 Gemini。網站不存任何紀錄。連接器（Tarot Whisper）的工具只要求抽牌需要的參數，不要求也不保存你的問題；透過 ChatGPT 呼叫時，OpenAI 會另外附帶大概位置等資料（詳見第 12 節）。
     </div>
 
     <h2>1. 我們是誰</h2>
     <p>本政策涵蓋「塔羅密語」（Tarot Whisper）的三個產品，都由 Alex Yeh 製作：</p>
     <ul>
-      <li><strong>塔羅密語 iPhone App</strong>（英文系統顯示為 TAROT，以下簡稱「本 App」）：一本塔羅日記，抽牌、寫下當下的想法，之後回頭看自己的心情起伏。本 App 沒有後端伺服器，也沒有帳號系統。第 2～10 節說的是本 App。</li>
+      <li><strong>塔羅密語 iPhone App</strong>（英文系統顯示為 TAROT，以下簡稱「本 App」）：一本塔羅日記，抽牌、寫下當下的想法，之後回頭看自己的心情起伏。本 App 沒有帳號系統，也不會把你的內容傳到我們的網站。第 2～10 節說的是本 App。</li>
       <li><strong>塔羅密語網站</strong>：<a href="https://tarot.angelz13.com/">tarot.angelz13.com</a>，在瀏覽器裡抽牌、產生可以帶去問 AI 的提示文字。見第 11 節。</li>
       <li><strong>塔羅密語連接器（Tarot Whisper）</strong>：MCP 連接器（網址 <code>https://tarot.angelz13.com/mcp</code>），加到你自己的 Claude 或 ChatGPT 之後，在對話裡抽牌、查牌義。見第 12 節與<a href="connector.html">連接器說明頁</a>。</li>
     </ul>
 
     <h2>2. 我們不收集的資料</h2>
-    <p>本 App 沒有伺服器，所以我們不會收到、也不會保存你在本 App 裡的任何資料，包括：</p>
+    <p>本 App 不會把你的內容傳給我們，所以我們不會收到、也不會保存下面這些資料：</p>
     <ul>
       <li>姓名、Email、電話、Apple ID、IDFA／IDFV 等任何可以識別你的資訊</li>
       <li>位置、通訊錄、相簿、麥克風、相機、健康資料（本 App 不要求這些權限）</li>
       <li>使用行為分析（沒有 Google Analytics、Firebase、Sentry、Crashlytics 這類分析或當機回報套件）</li>
       <li>廣告識別碼（沒有任何廣告套件）</li>
     </ul>
+    <p>本 App 只有一種情況會自己連到我們的網站：查有沒有新版。打開或回到 App、或你在設定頁按「檢查更新」時，它會向 www.angelz13.com 查有沒有新版，並一起拿回建議使用的 OpenAI 模型清單。這個請求不帶你的問題、抽牌、解讀，也不帶任何可以識別你的資料。連線經過 Cloudflare，帶有 IP 位址這類一般連線資訊；我們的程式不保存 IP 位址，只在短時間內錯誤的請求太多次時，用它暫時擋下那個來源，並記下國家與網路業者名稱。有新版時按「更新」，會在瀏覽器打開更新頁下載；我們只記「有人開始下載」，不記是誰。</p>
 
     <h2>3. 存在你 iPhone 上的資料</h2>
     <p>以下資料透過 iOS 的 <code>Capacitor Preferences</code> 與 Keychain 存在你的手機，只有本 App 讀得到：</p>
@@ -226,10 +227,10 @@
     <p>預設的 AI 解讀用 Apple 的 Foundation Models 框架，直接在你的 iPhone 上產生，你的問題、牌和紀錄不會離開手機。這需要支援 Apple 智慧的 iPhone，並開啟 Apple 智慧。</p>
 
     <h2>6. 你同意之後才會送出的資料</h2>
-    <p>下面兩個去處，第一次用到時本 App 會先說明會送出什麼、問你同不同意；你同意之後才會送出，之後可以在「設定 › 第三方 AI 分享」逐一撤回。撤回只影響之後的使用；已經送出的內容由對方依它的隱私政策處理，要刪除請向對方申請。</p>
+    <p>下面三個去處，第一次用到時本 App 會先說明會送出什麼、問你同不同意；你同意之後才會送出，之後可以在「設定 › 第三方 AI 分享」逐一撤回。撤回只影響之後的使用；已經送出的內容由對方依它的隱私政策處理，要刪除請向對方申請。</p>
 
     <h3>6-1 OpenAI（AI 解讀用 OpenAI 時）</h3>
-    <p>你在設定頁選了 OpenAI，或本機 AI 不能用而你有設金鑰時，本 App 會用你自己的 API 金鑰、<strong>直接從你的手機</strong>連到 OpenAI API（不經過任何中間伺服器），送出：</p>
+    <p>你在設定頁選了 OpenAI，或本機 AI 這次沒辦法解讀、你有設金鑰而且同意改用 OpenAI 時，本 App 會用你自己的 API 金鑰、<strong>直接從你的手機</strong>連到 OpenAI API（不經過任何中間伺服器），送出：</p>
     <ul>
       <li>這次的問題、抽到的牌和牌位（多擇一牌陣會含你填的選項名稱）</li>
       <li>之後的追問，以及從本機 AI 轉過來時的整段對話</li>
@@ -240,7 +241,10 @@
     <h3>6-2 ChatGPT 網頁</h3>
     <p>按「一鍵問 ChatGPT」或「詢問 ChatGPT」時，本 App 會開啟 ChatGPT 網頁，並把這次的問題、抽到的牌和牌位帶過去；從解讀或對話中途過去時，會帶上整段對話（你的追問和 AI 的回答）。ChatGPT 由 OpenAI 經營，之後在那邊的使用依 OpenAI 的隱私政策處理；本 App 不會另外保存。</p>
 
-    <p>不想讓任何內容離開手機的話，只用本機 AI、不設 OpenAI 金鑰、不按 ChatGPT 的按鈕就可以；抽牌、紀錄、回顧、提醒、小工具都不受影響。</p>
+    <h3>6-3 Gemini</h3>
+    <p>按「一鍵問 Gemini」或「複製並開 Gemini」時，本 App 會先把這次的問題、抽到的牌和牌位複製到剪貼簿，再開啟 Gemini；從解讀或對話中途過去時，複製的是整段對話（你的追問和 AI 的回答）。要你自己貼上、送出，內容才會到 Google。剪貼簿的內容，其他 App 可能讀得到，也可能同步到你自己的其他 Apple 裝置。Gemini 由 Google 經營，之後在那邊的使用依 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 的隱私政策</a>處理；本 App 不會另外保存。</p>
+
+    <p>不想讓任何內容離開手機的話，只用本機 AI、不設 OpenAI 金鑰、不按 ChatGPT 與 Gemini 的按鈕就可以；抽牌、紀錄、回顧、提醒、小工具都不受影響。</p>
 
     <h2>7. Siri、捷徑、「日誌」與提醒</h2>
     <ul>
@@ -315,28 +319,29 @@
     <div class="lang-divider">ENGLISH VERSION</div>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 22, 2026　・　Effective date: December 22, 2026</p>
+    <p class="updated">Last updated: December 25, 2026　・　Effective date: December 25, 2026</p>
 
     <div class="callout">
-      <strong>TL;DR:</strong> We collect <strong>no personal data</strong>. The 塔羅密語 (Tarot Whisper) iPhone app has no server: your draws and notes are stored on your iPhone and backed up automatically to your own iCloud, and content goes to OpenAI or ChatGPT only after you tap a button and agree. The website keeps no records at all. The connector's tools ask only for the parameters a draw needs, and neither ask for nor store your question; when called through ChatGPT, OpenAI also attaches data such as your approximate location (see section 12).
+      <strong>TL;DR:</strong> We collect <strong>no personal data</strong>. The 塔羅密語 (Tarot Whisper) iPhone app never sends your questions, draws or readings to our website; when you open it, it only checks whether a new version is available (see section 2). Your draws and notes are stored on your iPhone and backed up automatically to your own iCloud, and content goes to OpenAI, ChatGPT or Gemini only after you tap a button and agree. The website keeps no records at all. The connector's tools ask only for the parameters a draw needs, and neither ask for nor store your question; when called through ChatGPT, OpenAI also attaches data such as your approximate location (see section 12).
     </div>
 
     <h2>1. Who We Are</h2>
     <p>This policy covers the three products of 塔羅密語 (Tarot Whisper), all made by Alex Yeh:</p>
     <ul>
-      <li><strong>塔羅密語 iPhone app</strong>: shown as TAROT on devices set to English ("the app"). It is a tarot journal: draw a card, write down what is on your mind, and look back at how your mood has changed over time. The app has no backend server and no user accounts. Sections 2 to 10 are about the app.</li>
+      <li><strong>塔羅密語 iPhone app</strong>: shown as TAROT on devices set to English ("the app"). It is a tarot journal: draw a card, write down what is on your mind, and look back at how your mood has changed over time. The app has no user accounts and does not send your content to our website. Sections 2 to 10 are about the app.</li>
       <li><strong>塔羅密語 website</strong>: <a href="https://tarot.angelz13.com/">tarot.angelz13.com</a>, where you draw cards in your browser and get a prompt you can take to an AI. See section 11.</li>
       <li><strong>Tarot Whisper (塔羅密語 connector)</strong>: an MCP connector (URL <code>https://tarot.angelz13.com/mcp</code>). Add it to your own Claude or ChatGPT to draw cards and look up card meanings in a conversation. See section 12 and the <a href="connector.html">connector page</a>.</li>
     </ul>
 
     <h2>2. Data We Do NOT Collect</h2>
-    <p>The app has no server, so we never receive or keep any of your data in the app, including:</p>
+    <p>The app does not send your content to us, so we never receive or keep any of the following:</p>
     <ul>
       <li>Name, email, phone number, Apple ID, IDFA / IDFV, or any other identifier</li>
       <li>Location, contacts, photos, microphone, camera, or health data (the app does not request these permissions)</li>
       <li>Usage analytics (no Google Analytics, Firebase, Sentry, Crashlytics, or similar analytics or crash-reporting SDKs)</li>
       <li>Advertising identifiers (no ad SDKs of any kind)</li>
     </ul>
+    <p>There is only one case in which the app contacts our website on its own: checking for a new version. When you open or return to the app, or tap "檢查更新" (Check for updates) in Settings, it asks www.angelz13.com whether a new version is available and gets back the list of recommended OpenAI models. The request carries none of your questions, draws or readings, and nothing that identifies you. It passes through Cloudflare with ordinary connection information such as your IP address; our code does not store the IP address, and uses it only to temporarily block a source that sends too many invalid requests in a short time, in which case it records the country and network provider. When a new version is available and you tap "更新" (Update), your browser opens the update page to download it; we record only that a download started, not who started it.</p>
 
     <h2>3. Data Stored on Your iPhone</h2>
     <p>The following data is stored on your device through iOS <code>Capacitor Preferences</code> and the Keychain, and only the app can read it:</p>
@@ -356,10 +361,10 @@
     <p>By default, AI readings are generated on your iPhone with Apple's Foundation Models framework, so your question, cards and history do not leave the device. This requires an iPhone that supports Apple Intelligence, with Apple Intelligence turned on.</p>
 
     <h2>6. Data Sent Only With Your Consent</h2>
-    <p>For both destinations below, the first time you use them the app explains what will be sent and asks for your consent. Nothing is sent until you agree, and you can revoke each consent at any time in Settings › 第三方 AI 分享 (Third-party AI sharing). Revoking affects future use only; content already sent is handled under that provider's privacy policy, and deletion requests should go to them.</p>
+    <p>For the three destinations below, the first time you use them the app explains what will be sent and asks for your consent. Nothing is sent until you agree, and you can revoke each consent at any time in Settings › 第三方 AI 分享 (Third-party AI sharing). Revoking affects future use only; content already sent is handled under that provider's privacy policy, and deletion requests should go to them.</p>
 
     <h3>6-1 OpenAI (when AI readings use OpenAI)</h3>
-    <p>If you choose OpenAI in Settings, or on-device AI is unavailable and you have set a key, the app connects to the OpenAI API <strong>directly from your iPhone</strong> with your own API key (no intermediary server) and sends:</p>
+    <p>If you choose OpenAI in Settings, or on-device AI cannot give a reading this time, you have set a key and you agree to use OpenAI instead, the app connects to the OpenAI API <strong>directly from your iPhone</strong> with your own API key (no intermediary server) and sends:</p>
     <ul>
       <li>The question, the drawn cards and their positions (for the choice spread, including the option names you entered)</li>
       <li>Follow-up questions, and the whole conversation when you switch over from on-device AI</li>
@@ -370,7 +375,10 @@
     <h3>6-2 ChatGPT on the web</h3>
     <p>When you tap "一鍵問 ChatGPT" or "詢問 ChatGPT" (Ask ChatGPT), the app opens ChatGPT on the web with the question, cards and positions; if you go there in the middle of a reading or conversation, the whole conversation (your follow-ups and the AI's answers) goes along. ChatGPT is run by OpenAI, and what you do there is handled under OpenAI's privacy policy. The app keeps no separate copy.</p>
 
-    <p>If you want nothing to leave your iPhone, use on-device AI only, do not set an OpenAI key, and do not tap the ChatGPT buttons. Drawing, history, Review, reminders and the widget all keep working.</p>
+    <h3>6-3 Gemini</h3>
+    <p>When you tap "一鍵問 Gemini" (Ask Gemini) or "複製並開 Gemini" (Copy and open Gemini), the app first copies the question, cards and positions to the clipboard and then opens Gemini; if you go there in the middle of a reading or conversation, the whole conversation (your follow-ups and the AI's answers) is copied. Nothing reaches Google until you paste and send it yourself. Other apps may be able to read the clipboard, and it may sync to your other Apple devices. Gemini is run by Google, and what you do there is handled under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. The app keeps no separate copy.</p>
+
+    <p>If you want nothing to leave your iPhone, use on-device AI only, do not set an OpenAI key, and do not tap the ChatGPT or Gemini buttons. Drawing, history, Review, reminders and the widget all keep working.</p>
 
     <h2>7. Siri, Shortcuts, Journal and Reminders</h2>
     <ul>

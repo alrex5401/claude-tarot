@@ -179,7 +179,7 @@
 
 
     <h1>支援與常見問題</h1>
-    <p class="updated">最後更新：2026 年 11 月 8 日</p>
+    <p class="updated">最後更新：2026 年 12 月 25 日</p>
 
     <p>這一頁是「塔羅密語」iPhone App 的支援頁。同一個網址上的塔羅密語網站在瀏覽器裡抽牌、產生可以帶去問 AI 的提示文字，不存任何紀錄；網站有問題也歡迎來信。</p>
 
@@ -189,11 +189,12 @@
 
     <h2>1. AI 解讀有哪幾種？</h2>
     <ul>
-      <li><strong>iPhone 本機 AI</strong>（預設）：直接在手機上產生，不用金鑰、不用付費、沒網路也能用，問題和牌不會離開手機。需要支援 Apple 智慧的 iPhone（iPhone 15 Pro 以上），並開啟 Apple 智慧。牌陣太長超過本機上限時，有設 OpenAI 金鑰會自動改用 OpenAI。</li>
+      <li><strong>iPhone 本機 AI</strong>（預設）：直接在手機上產生，不用金鑰、不用付費、沒網路也能用，問題和牌不會離開手機。需要支援 Apple 智慧的 iPhone（iPhone 15 Pro 以上），並開啟 Apple 智慧。牌陣太長、或本機 AI 這次沒辦法解讀時，有設 OpenAI 金鑰的話，App 會先問你要不要改用 OpenAI；按「不要送」，這次的內容就不會離開手機。</li>
       <li><strong>OpenAI</strong>：解讀比較細，要用你自己的 OpenAI API 金鑰（見第 2 題），每次會用到一點你自己的額度。在「⚙️ 設定 → 解讀引擎」切換。</li>
       <li><strong>一鍵問 ChatGPT</strong>：抽完牌按這個，會開啟 ChatGPT 網頁並把問題和牌帶過去，不用金鑰。</li>
+      <li><strong>一鍵問 Gemini</strong>：App 先幫你把問題和牌複製好，再打開 Gemini；在輸入框長按、選「貼上」再送出，不用金鑰。</li>
     </ul>
-    <p>用 OpenAI 或 ChatGPT 之前，App 會先說明會送出什麼、問你同不同意（見第 7 題）。</p>
+    <p>用 OpenAI、ChatGPT 或 Gemini 之前，App 會先說明會送出什麼、問你同不同意（見第 7 題）。</p>
 
     <h2>2. 如何取得 OpenAI API key？</h2>
     <p>只有想用 OpenAI 解讀才需要；用本機 AI 完全不用。首次設定約 5 分鐘、要綁信用卡：</p>
@@ -203,11 +204,11 @@
       <li>左側點 <code>API keys</code> → <code>Create new secret key</code> → 命名「Tarot iOS」→ 複製整串（<code>sk-</code> 開頭；金鑰只會顯示一次）</li>
       <li>回到 App 進「⚙️ 設定」貼上、按「儲存」，再按「測試連線」確認</li>
     </ol>
-    <p>金鑰存在 iPhone 的 Keychain，App 無法替你向 OpenAI 收費；用量在 <a href="https://platform.openai.com/usage" target="_blank" rel="noopener">platform.openai.com/usage</a> 查得到。估計每次解讀：mini 約 NT$1-2、旗艦約 NT$3-5（依問題與牌數）。</p>
+    <p>金鑰存在 iPhone 的 Keychain，App 無法替你向 OpenAI 收費；用量在 <a href="https://platform.openai.com/usage" target="_blank" rel="noopener">platform.openai.com/usage</a> 查得到。估計每次解讀約 NT$0.2-1（依模型、牌數與追問次數），實際以 OpenAI 帳單為準。</p>
 
     <h2>3. AI 解讀沒回應或報錯怎麼辦？</h2>
     <ul>
-      <li><strong>設定裡沒有本機 AI 可選</strong>：這支 iPhone 不支援 Apple 智慧，或還沒開啟 Apple 智慧。可以改用 OpenAI，或抽完按「一鍵問 ChatGPT」。</li>
+      <li><strong>設定裡沒有本機 AI 可選</strong>：這支 iPhone 不支援 Apple 智慧，或還沒開啟 Apple 智慧。可以改用 OpenAI，或抽完按「一鍵問 ChatGPT」「一鍵問 Gemini」。</li>
       <li><strong>連線錯誤／逾時</strong>：確認網路通暢，再試一次。</li>
       <li><strong>401 Unauthorized</strong>：API key 錯誤或失效。回設定頁重貼一次，按「測試連線」確認。</li>
       <li><strong>429 Too Many Requests</strong>：超過 OpenAI 的速率限制，等 1 分鐘再試。</li>
@@ -230,16 +231,16 @@
     <h2>6. 怎麼把紀錄送到 iPhone 的「日誌」App？</h2>
     <p>這要先裝一個捷徑。第一次用時，App 會顯示捷徑的安裝連結，照著加入就好。之後在紀錄上按送到日誌，那筆紀錄和牌陣圖會存進 Apple 的「日誌」App。</p>
 
-    <h2>7. 怎麼撤回送到 OpenAI 或 ChatGPT 的同意？</h2>
+    <h2>7. 怎麼撤回送到 OpenAI、ChatGPT 或 Gemini 的同意？</h2>
     <p>到「⚙️ 設定 → 第三方 AI 分享」，逐一撤回。撤回之後，下次用到時 App 會再問你一次。</p>
 
     <h2>8. 我可以離線使用嗎？</h2>
     <p>抽牌、看牌義、紀錄、回顧、本機 AI 解讀、每日提醒、小工具都可以在沒網路時使用。</p>
-    <p>OpenAI 解讀和「一鍵問 ChatGPT」需要連線；iCloud 備份會在有網路時才上傳。</p>
+    <p>OpenAI 解讀、「一鍵問 ChatGPT」和「一鍵問 Gemini」需要連線；iCloud 備份會在有網路時才上傳。</p>
 
     <h2>9. 隱私問題</h2>
     <p>完整說明：<a href="privacy.html">隱私政策</a></p>
-    <p>一句話總結：本 App 沒有伺服器，我們不收集你的個人資料；紀錄存在你的 iPhone 和你自己的 iCloud，送到 OpenAI 或 ChatGPT 之前會先問你。</p>
+    <p>一句話總結：我們不收集你的個人資料，你的問題、抽牌與解讀不會傳到我們的網站；打開 App 時只會查有沒有新版（連線經過 Cloudflare、帶有 IP 位址）。紀錄存在你的 iPhone 和你自己的 iCloud，送到 OpenAI、ChatGPT 或 Gemini 之前會先問你。</p>
 
     <h2>10. 回報 Bug／建議功能</h2>
     <p>歡迎來信 <a href="mailto:alex.yeh@angelz13.com">alex.yeh@angelz13.com</a>。回報 Bug 時請附上：</p>
@@ -257,7 +258,7 @@
     <div class="lang-divider">ENGLISH VERSION</div>
 
     <h1>Support &amp; FAQ</h1>
-    <p class="updated">Last updated: November 8, 2026</p>
+    <p class="updated">Last updated: December 25, 2026</p>
 
     <p>This page supports the 塔羅密語 (Tarot Whisper) iPhone app. The 塔羅密語 website at the same address draws cards in your browser and gives you a prompt to take to an AI, and keeps no records. Questions about the website are welcome by email too.</p>
 
@@ -267,11 +268,12 @@
 
     <h2>1. What kinds of AI reading are there?</h2>
     <ul>
-      <li><strong>On-device AI</strong> (default): generated on your iPhone, with no key, no cost and no internet needed, and your question and cards never leave the device. Requires an iPhone that supports Apple Intelligence (iPhone 15 Pro or later) with Apple Intelligence turned on. If a spread is too long for the on-device limit and you have set an OpenAI key, the app switches to OpenAI.</li>
+      <li><strong>On-device AI</strong> (default): generated on your iPhone, with no key, no cost and no internet needed, and your question and cards never leave the device. Requires an iPhone that supports Apple Intelligence (iPhone 15 Pro or later) with Apple Intelligence turned on. If a spread is too long, or on-device AI cannot give a reading this time, and you have set an OpenAI key, the app first asks whether to use OpenAI instead; tap "不要送" (Don't send) and nothing leaves your iPhone.</li>
       <li><strong>OpenAI</strong>: more detailed readings using your own OpenAI API key (see question 2), which uses a little of your own credit each time. Switch engines in "⚙️ Settings → 解讀引擎 (Reading engine)".</li>
       <li><strong>一鍵問 ChatGPT (Ask ChatGPT)</strong>: tap it after drawing to open ChatGPT on the web with your question and cards. No key needed.</li>
+      <li><strong>一鍵問 Gemini (Ask Gemini)</strong>: the app copies your question and cards, then opens Gemini; touch and hold the input box, choose Paste, and send. No key needed.</li>
     </ul>
-    <p>Before anything goes to OpenAI or ChatGPT, the app explains what will be sent and asks for your consent (see question 7).</p>
+    <p>Before anything goes to OpenAI, ChatGPT or Gemini, the app explains what will be sent and asks for your consent (see question 7).</p>
 
     <h2>2. How do I get an OpenAI API key?</h2>
     <p>You only need one for OpenAI readings; on-device AI needs no key. First-time setup takes about 5 minutes and requires a credit card:</p>
@@ -281,11 +283,11 @@
       <li>Click <code>API keys</code> → <code>Create new secret key</code> → name it "Tarot iOS" → copy the full string (starts with <code>sk-</code>; it is shown only once)</li>
       <li>Back in the app, open "⚙️ Settings", paste the key, tap "儲存" (Save), then "測試連線" (Test connection)</li>
     </ol>
-    <p>The key is stored in your iPhone's Keychain, and the app cannot charge you through OpenAI; you can check usage at <a href="https://platform.openai.com/usage" target="_blank" rel="noopener">platform.openai.com/usage</a>. Each reading costs roughly NT$1-2 with a mini model and NT$3-5 with a flagship model, depending on the question and number of cards.</p>
+    <p>The key is stored in your iPhone's Keychain, and the app cannot charge you through OpenAI; you can check usage at <a href="https://platform.openai.com/usage" target="_blank" rel="noopener">platform.openai.com/usage</a>. Each reading costs roughly NT$0.2-1, depending on the model, the number of cards and any follow-ups; your OpenAI bill is the final figure.</p>
 
     <h2>3. AI reading not responding or showing errors?</h2>
     <ul>
-      <li><strong>No on-device AI option in Settings</strong>: this iPhone does not support Apple Intelligence, or Apple Intelligence is turned off. Use OpenAI instead, or tap "一鍵問 ChatGPT" after drawing.</li>
+      <li><strong>No on-device AI option in Settings</strong>: this iPhone does not support Apple Intelligence, or Apple Intelligence is turned off. Use OpenAI instead, or tap "一鍵問 ChatGPT" or "一鍵問 Gemini" after drawing.</li>
       <li><strong>Connection error / timeout</strong>: check your network and try again.</li>
       <li><strong>401 Unauthorized</strong>: invalid or expired API key. Paste it again in Settings and tap "Test connection".</li>
       <li><strong>429 Too Many Requests</strong>: OpenAI rate limit exceeded. Wait a minute and try again.</li>
@@ -308,16 +310,16 @@
     <h2>6. How do I send an entry to Apple's Journal app?</h2>
     <p>This needs a Shortcut. The first time, the app shows the install link; add the Shortcut from there. After that, send an entry from your history and it is saved, with its spread image, into Apple's Journal app.</p>
 
-    <h2>7. How do I revoke consent for OpenAI or ChatGPT?</h2>
+    <h2>7. How do I revoke consent for OpenAI, ChatGPT or Gemini?</h2>
     <p>Go to "⚙️ Settings → 第三方 AI 分享 (Third-party AI sharing)" and revoke each one. After you revoke, the app will ask again the next time.</p>
 
     <h2>8. Can I use the app offline?</h2>
     <p>Drawing, card meanings, history, Review, on-device AI readings, daily reminders and the widget all work offline.</p>
-    <p>OpenAI readings and "一鍵問 ChatGPT" need a connection, and iCloud backups upload once you are online.</p>
+    <p>OpenAI readings, "一鍵問 ChatGPT" and "一鍵問 Gemini" need a connection, and iCloud backups upload once you are online.</p>
 
     <h2>9. Privacy questions</h2>
     <p>Full details: <a href="privacy.html">Privacy Policy</a></p>
-    <p>TL;DR: the app has no server, and we collect no personal data. Your history stays on your iPhone and in your own iCloud, and the app asks before sending anything to OpenAI or ChatGPT.</p>
+    <p>TL;DR: we collect no personal data, and your questions, draws and readings are never sent to our website. When you open the app, it only checks whether a new version is available; that request passes through Cloudflare and carries your IP address. Your history stays on your iPhone and in your own iCloud, and the app asks before sending anything to OpenAI, ChatGPT or Gemini.</p>
 
     <h2>10. Report a bug / Suggest a feature</h2>
     <p>Email <a href="mailto:alex.yeh@angelz13.com">alex.yeh@angelz13.com</a>. When reporting a bug, please include:</p>
